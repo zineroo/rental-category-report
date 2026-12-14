@@ -140,7 +140,7 @@ SELECT * FROM cron.job_run_details ORDER BY start_time DESC;
 
 ## How it was built
 
-Built with AI assistance (Claude), which drafted the SQL and ran it and the tests in a local PostgreSQL environment. I reviewed the code and the results.
+Built with AI assistance (Claude).
 
 ## Author
 
