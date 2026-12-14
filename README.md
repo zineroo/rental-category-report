@@ -6,8 +6,6 @@ An automated business report in **PostgreSQL** built on the classic DVD Rental s
 
 It builds a detailed table (one row per rental) and a summary table (one row per store and category). A trigger keeps the summary in sync, a stored procedure rebuilds everything safely, and a scheduler refreshes it every week. Seven automated tests prove it works.
 
-**Demo video:** _[add your video link here]_
-
 ---
 
 ## Results
@@ -137,10 +135,6 @@ SELECT * FROM cron.job_run_details ORDER BY start_time DESC;
 
 - DVD Rental sample database: PostgreSQL Tutorial / Neon.
 - [PostgreSQL docs: `INSERT … ON CONFLICT`](https://www.postgresql.org/docs/current/sql-insert.html) and [pg_cron](https://github.com/citusdata/pg_cron).
-
-## How it was built
-
-Built with AI assistance (Claude).
 
 ## Author
 
